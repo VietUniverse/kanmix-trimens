@@ -1,0 +1,5 @@
+scope,n,members,test_mean,test_snap_mean,base_median,base_p90,base_within5,snap_median,snap_p90,snap_within5
+building_0,536,23,5.512,5.467,,,,3.951,11.23,58.6
+building_1,307,35,8.578,8.582,,,,7.234,16.48,36.5
+building_2,268,42,8.578,8.572,,,,5.834,17.21,45.5
+overall,1111,100,7.0990,7.0769,5.0964,14.8895,49.05,5.0525,15.2323,49.32

@@ -1,0 +1,16 @@
+# KANMix-TrimEns (KMTE) — runtime requirements
+#
+# The reported run used a CUDA build of PyTorch. Install a CUDA wheel that
+# matches your driver, e.g.:
+#   pip install torch==2.14.0 --index-url https://download.pytorch.org/whl/cu132
+#
+# The ensemble/scoring script itself only needs numpy + scikit-learn and runs
+# fine on CPU.
+torch==2.14.0
+numpy==2.5.4
+pandas==3.1.0
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2
+joblib==1.6.0
+tqdm

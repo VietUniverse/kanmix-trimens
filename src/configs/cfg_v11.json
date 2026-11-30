@@ -1,0 +1,6 @@
+[
+{"building":1,"seed":2311,"arch":"parallel","variant":"both","epochs":75,"tag":"b1_v11a","lr":0.0001,"batch":256,"gain":0.35,"noise":0.15,"offset":0.12,"drop":0.15,"drop_ap":0.12,"eval_ema":false,"phone_bal":true,"group":6,"mixup":0.15},
+{"building":1,"seed":2312,"arch":"parallel","variant":"zrel","epochs":75,"tag":"b1_v11b","lr":0.0001,"batch":256,"gain":0.34,"noise":0.14,"offset":0.12,"drop":0.15,"drop_ap":0.12,"eval_ema":false,"phone_bal":true,"group":12},
+{"building":2,"seed":2311,"arch":"parallel","variant":"both","epochs":80,"tag":"b2_v11a","lr":0.0001,"batch":256,"gain":0.35,"noise":0.15,"offset":0.12,"drop":0.15,"drop_ap":0.12,"eval_ema":false,"phone_bal":true,"group":6,"mixup":0.15,"consist":0.05},
+{"building":2,"seed":2312,"arch":"parallel","variant":"zrel","epochs":80,"tag":"b2_v11b","lr":0.0001,"batch":256,"gain":0.34,"noise":0.14,"offset":0.12,"drop":0.15,"drop_ap":0.12,"eval_ema":false,"phone_bal":true,"group":12}
+]

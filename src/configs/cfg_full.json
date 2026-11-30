@@ -1,0 +1,5 @@
+[
+{"building":0,"seed":2401,"arch":"parallel","variant":"both","epochs":90,"tag":"b0_full","lr":0.0001,"batch":256,"gain":0.28,"noise":0.10,"offset":0.08,"drop":0.12,"drop_ap":0.08,"group":6,"mixup":0.15},
+{"building":1,"seed":2401,"arch":"parallel","variant":"both","epochs":90,"tag":"b1_full","lr":0.0001,"batch":256,"gain":0.35,"noise":0.15,"offset":0.12,"drop":0.15,"drop_ap":0.12,"group":6,"mixup":0.15,"phone_bal":true},
+{"building":2,"seed":2401,"arch":"parallel","variant":"both","epochs":90,"tag":"b2_full","lr":0.0001,"batch":256,"gain":0.30,"noise":0.12,"offset":0.10,"drop":0.13,"drop_ap":0.10,"group":6,"mixup":0.15}
+]

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Model checkpoints and banks (several GB — intentionally not tracked)
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+bank/
+banks/
+checkpoints/
+runs/
+weights/
+
+# Data
+data/
+UJIndoorLoc/
+*.csv
+!results/*.csv
+
+# Logs / editor
+*.log
+*.err
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
