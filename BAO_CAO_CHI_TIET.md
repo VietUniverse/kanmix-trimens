@@ -263,10 +263,22 @@ Muốn xuống 6 m cần thay đổi lớn hơn: biểu diễn tín hiệu mới
 
 ## 11. Cách tái lập
 
+### 11.0. Trạng thái tái lập (đọc trước)
+
+Repo chia sẻ **phương pháp + mã + cấu hình + số liệu**, nhưng **không tự chứa hoàn toàn**:
+
+1. **Không kèm checkpoint** (~4 GB). Muốn ra đúng 7,077 m phải huấn luyện lại khoảng 100 thành viên.
+2. Các script `src/` giữ **đường dẫn tuyệt đối trên máy tác giả** và phụ thuộc **gói nội bộ `ips`** (chuẩn hóa đặc trưng + lớp KAN), **không nằm trong repo**.
+3. `train_v9.py` cần thêm biến thể `common7` (thư mục `v7`), cũng không kèm.
+
+Nói cách khác: đọc và kiểm chứng số liệu được; chạy lại từ đầu cần bổ sung gói `ips`, các biến thể `common` và dữ liệu. Phần dưới mô tả quy trình đầy đủ để người có đủ thành phần tái lập.
+
 ### 11.1. Chuẩn bị
 
 - Python 3.10+.
 - `pip install -r requirements.txt` (PyTorch bản CUDA nếu có GPU).
+- Gói nội bộ `ips` (chuẩn hóa đặc trưng `rss_ap_robust`, `rss_global_relative`, `rss_row_rank`, `ap_frequency`, `rss_standard`; các lớp `BSRBF_KAN`, `ResidualKANMixer`, `DirectKANMixer`) — liên hệ tác giả.
+- Các biến thể `common.py` / `common7.py` khớp với từng phiên bản bank.
 - Tải **UJIIndoorLoc** và đặt theo cấu trúc mà các script mong đợi:
   ```
   <ROOT>/data/ujiindoorloc (1)/UJIndoorLoc/trainingData.csv
@@ -284,7 +296,7 @@ Các file trong `src/` giữ **đường dẫn tuyệt đối trên máy tác gi
 ### 11.3. Huấn luyện lại (nếu cần)
 
 ```bash
-python src/train_bank.py --json-file src/configs/....json   # thành viên bản gốc
+python src/train_bank.py --json-file src/configs/bank_cfg.json   # thành viên bản gốc (bank_cfg không kèm)
 python src/train_v9.py   --json-file src/configs/cfg_v11.json
 python src/train_full.py --json-file src/configs/cfg_full.json
 ```
